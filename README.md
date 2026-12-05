@@ -4,7 +4,7 @@
 
 A modern, responsive AI chat application inspired by ChatGPT, featuring AI-powered conversations, image generation, file uploads, voice responses, and a clean user interface.
 
-**Built with HTML, CSS, JavaScript, and Google's Gemini API.**
+**Built with HTML, CSS, And JavaScript.**
 
 ## 👨‍💻 Developer
 
